@@ -29,7 +29,7 @@
   },
   "UOFT_COMPSCI27": {
     "limit": 12,
-    "available": 1
+    "available": 0
   },
   "UOFT_EARTHSCI27": {
     "limit": 6,
@@ -37,7 +37,7 @@
   },
   "UOFT_ENG27": {
     "limit": 170,
-    "available": 148
+    "available": 146
   },
   "UOFT_ENV27": {
     "limit": 2,
