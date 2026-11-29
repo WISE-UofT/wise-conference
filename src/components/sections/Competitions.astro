@@ -1,12 +1,130 @@
 ---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
 import SectionLayout from "../../layouts/SectionLayout.astro";
 import PersonCard from "../speakers/PersonCard.astro";
 import PersonGrid from "../speakers/PersonGrid.astro";
 import erin from "../../assets/competitions/Erin Ricaloglu.jpg";
 import dream from "../../assets/competitions/Dream Tuitt-Barnes.jpg";
+import clara from "../../assets/competitions/Clara Phillips.jpg";
+import stampMountains from "../../assets/competitions/stamp-mountains.png";
+import stampSky from "../../assets/competitions/stamp-sky.png";
+import stampCoast from "../../assets/competitions/stamp-coast.png";
 
-const blurb =
-  "Explore the rapidly evolving world of neurotechnology and brain-computer interfaces with experts working across research, healthcare, and industry. Hear how they're turning brain signals into real-world applications, the paths that brought them into the field, and what breakthroughs could shape the future of how humans interact with technology.";
+interface Host {
+  name: string;
+  title: string;
+  bio: string;
+  image?: ImageMetadata;
+  pronouns?: string;
+  preferredName?: string;
+  objectPosition?: string;
+}
+
+interface Competition {
+  name: string;
+  when: string;
+  description: string;
+  signup?: string;
+  hosts: Host[];
+  stamp: ImageMetadata;
+}
+
+const competitions: Competition[] = [
+  {
+    name: "Software Innovation Challenge",
+    when: "Sunday, 24 January, 11:00AM - 1:00PM | Pier 11",
+    stamp: stampMountains,
+    hosts: [],
+    description: `Deadline: Make sure to register by December 31st, 2026, @ 11:59PM.
+
+Following this year’s theme of “Breaking New Ground,” participants will work in teams to design and build an innovative, user-facing software solution (such as a web app, mobile app, or interactive dashboard) that addresses a real-world challenge. A detailed case document and judging rubric outlining the specific problem and expectations will be released on January 17, 2027, giving selected teams one week prior to the conference to develop their solution. Students may apply as a team or individually.
+
+Teams must be of 3–4 students and will give a 5-minute presentation (including a working demo) to a panel of judges on conference day.
+
+Final deliverables include a working software application and a live presentation; teams will submit their project and officially register via an external platform (Devpost).
+
+Submitting this form enters you or your team into the selection pool, and we will reach out with the Devpost link if you are selected to participate.
+
+Only students are eligible to participate, and a valid WISENC 2027 conference ticket is required for all competing team members.
+Prizes: TBD`,
+  },
+  {
+    name: "5 Minute Thesis (5MT)",
+    when: "Saturday, 23 January, 10:30AM - 12:00PM | Pier 9",
+    stamp: stampSky,
+    hosts: [
+      {
+        name: "Erin Ricaloglu",
+        title: "PhD Student, Behavioural Neuroscience @ University of Toronto",
+        image: erin,
+        objectPosition: "center 46%",
+        bio: "Erin Ricaloglu is a PhD student in Behavioural Neuroscience at the University of Toronto, where she studies the role of epigenetics in memory and Alzheimer’s disease. Her research explores how changes in gene regulation contribute to brain function and neurodegeneration. Outside of the lab, she is passionate about making science more accessible and supporting young women pursuing careers in STEM. Erin looks forward to connecting with students and hearing about their research and ideas at WISENC 2027.",
+      },
+    ],
+    description: `Deadline: Make sure to register by 31 December, 2026 11:59PM.
+
+We invite students from any STEM background to present their research to a panel of judges and have the opportunity to showcase their findings to a wider audience. Participants will be given five minutes to present their thesis research in an engaging manner using only one static slide.
+
+Only one static slide is permitted.
+No additional electronic media or props are allowed.
+Presentations are limited to 5 minutes maximum and competitors exceeding 5 minutes will face a penalty.
+Presentations will be assessed on communication, comprehension, engagement and quality of work.
+Prizes: TBD`,
+  },
+  {
+    name: "Poster Fair",
+    when: "Sunday, 24 January, 4:00PM - 5:00PM | Harbour Foyer",
+    stamp: stampCoast,
+    hosts: [
+      {
+        name: "Clara Phillips",
+        title: "Postdoctoral Fellow @ University of Toronto",
+        image: clara,
+        objectPosition: "center 32%",
+        bio: "Clara Phillips is a Postdoctoral Fellow at the University of Toronto, supported by NSERC and the UHN Canada Leads program. She completed her PhD in Mechanical and Industrial Engineering at the University of Toronto in 2026. Her research combines structural testing and design of lower-limb prosthetic sockets to (1) increase the successful uptake of 3D printing in clinical workflows, and (2) design more comfortable, better-fitting devices for people with limb loss. She works closely with clinicians and industry partners to move these advances from the lab into practice.",
+      },
+      {
+        name: "Dream Tuitt-Barnes",
+        title: "Medical Student @ Queen's University",
+        image: dream,
+        objectPosition: "center 28%",
+        bio: "Dream Tuitt-Barnes is a third-year medical student at Queen’s University, where she entered medicine through the Queen’s Accelerated Route to Medical School (QuARMS). An aspiring plastic and reconstructive surgeon, her research interests span surgical outcomes, health equity, medical education, and artificial intelligence in healthcare. She is passionate about advancing representation in medicine, promoting equitable access to healthcare, and empowering underrepresented youth through mentorship and advocacy. Recognized as one of Canada’s Top 100 Black Women to Watch in 2026, Dream is committed to leveraging research, leadership, and community engagement to drive meaningful change and inspire the next generation of women in STEM.",
+      },
+    ],
+    description: `Deadline: Registration is full, but you can be added to a waitlist by 31 December, 2026 11:59PM (EST).
+
+WISE is thrilled to invite students of all STEM backgrounds and years of study to share your research with the WISE community and practice your scientific communication.
+
+We invite submissions describing new research and innovations across STEM fields. These could include original research projects, literature reviews, case studies, program evaluations, or other initiatives showcasing advancements in science, technology, engineering, and mathematics.
+
+The event’s structure will allow participants to walk freely around the room and present their poster to a judge.
+Participants will be assigned a 15 minute judging slot during which they must be present at their posters.
+Those who wish to present work done alongside a PI or in any lab must get permission from their supervisors to present their research.
+Posters will be judged based on presentation skills, poster visuals, and research competence.
+Prizes: TBD`,
+  },
+  {
+    name: "WISE x UTAT Electrical Circuit Competition",
+    when: "Saturday, 23 January, 1:30PM - 3:00PM | Pier 9",
+    stamp: stampMountains,
+    hosts: [],
+    description: `Deadline: Make sure to register by 31 December, 2026 11:59PM (EST).
+
+WISE is thrilled to be collaborating with the University of Toronto Aerospace Team (UTAT) to bring in a fresh competition that allows participants to test the limits of their skills in hardware. Participants will be given a specific problem and be tasked with designing the hardware solution, then presenting their solution to a team of judges.
+
+Students will work in teams of 3–4.
+Team solutions will be judged by UTAT executives.
+Prizes: TBD`,
+  },
+];
+
+function hostLine(hosts: Host[]) {
+  const names = hosts.map((host) => host.name);
+  if (names.length <= 1) return names[0] ?? "";
+  if (names.length === 2) return `${names[0]} and ${names[1]}`;
+  return `${names.slice(0, -1).join(", ")}, and ${names.at(-1)}`;
+}
 ---
 
 <SectionLayout title="Competitions" id="competitions">
@@ -24,77 +142,95 @@ const blurb =
     </p>
   </div>
 
-  <p class="mt-6 text-center text-[0.98rem] leading-7 text-ink/90">
-    Stay tuned for more details!
-  </p>
-
-  <h3 class="mt-12 text-center font-serif text-2xl font-medium text-ink">
-    Competition Judges
-  </h3>
-  <PersonGrid count={3} maxColumns={3} class="mt-8">
-    <PersonCard
-      name="Erin Ricaloglu"
-      title="PhD Student, Behavioural Neuroscience @ University of Toronto"
-      image={erin}
-      objectPosition="center 46%"
-      bio="Erin Ricaloglu is a PhD student in Behavioural Neuroscience at the University of Toronto, where she studies the role of epigenetics in memory and Alzheimer’s disease. Her research explores how changes in gene regulation contribute to brain function and neurodegeneration. Outside of the lab, she is passionate about making science more accessible and supporting young women pursuing careers in STEM. Erin looks forward to connecting with students and hearing about their research and ideas at WISENC 2027."
-    />
-    <PersonCard
-      name="Dream Tuitt-Barnes"
-      title="Medical Student @ Queen's University"
-      image={dream}
-      objectPosition="center 28%"
-      bio="Dream Tuitt-Barnes is a third-year medical student at Queen’s University, where she entered medicine through the Queen’s Accelerated Route to Medical School (QuARMS). An aspiring plastic and reconstructive surgeon, her research interests span surgical outcomes, health equity, medical education, and artificial intelligence in healthcare. She is passionate about advancing representation in medicine, promoting equitable access to healthcare, and empowering underrepresented youth through mentorship and advocacy. Recognized as one of Canada’s Top 100 Black Women to Watch in 2026, Dream is committed to leveraging research, leadership, and community engagement to drive meaningful change and inspire the next generation of women in STEM."
-    />
-    <PersonCard
-      name="Clara Phillips"
-      title="Postdoctoral Fellow @ University of Toronto"
-      bio="Clara Phillips is a Postdoctoral Fellow at the University of Toronto, supported by NSERC and the UHN Canada Leads program. She completed her PhD in Mechanical and Industrial Engineering at the University of Toronto in 2026. Her research combines structural testing and design of lower-limb prosthetic sockets to (1) increase the successful uptake of 3D printing in clinical workflows, and (2) design more comfortable, better-fitting devices for people with limb loss. She works closely with clinicians and industry partners to move these advances from the lab into practice."
-    />
-  </PersonGrid>
-
-  <!--
-    Competition postcards are commented out until that content is ready.
+  <div class="mt-10 space-y-8">
     {
-      [0, 1].map(() => (
-        <article class="rounded-2xl border-2 border-[#f3c6d8] bg-white/80 p-6 md:p-8">
-          <div class="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_1px_minmax(0,1fr)]">
-            <div>
-              <h3 class="font-serif text-2xl font-medium text-ink">
-                Competition Name
+      competitions.map((competition) => (
+        <article class="relative rounded-[20px] border-[12px] border-[#FEE9F2] bg-white px-5 py-7 sm:px-8 sm:py-9">
+          {competition.hosts.length === 0 && (
+            <Image
+              src={competition.stamp}
+              alt=""
+              width={119}
+              class="pointer-events-none absolute top-4 right-4 w-16 sm:top-6 sm:right-6 sm:w-20"
+              aria-hidden="true"
+            />
+          )}
+          <div
+            class:list={[
+              "grid items-start gap-8",
+              competition.hosts.length > 0 &&
+                "lg:grid-cols-[minmax(0,1fr)_1px_minmax(0,1.05fr)] lg:gap-10",
+            ]}
+          >
+            <div class={competition.hosts.length === 0 ? "pr-20 sm:pr-28" : ""}>
+              <h3 class="font-spartan text-[2rem] font-bold leading-[1.4] text-ink sm:text-[36px] sm:leading-[51px]">
+                {competition.name}
               </h3>
-              <p class="mt-2 text-sm text-ink/80">Host Names</p>
-              <p class="text-sm text-ink/70">
-                Saturday, 10:30AM - 12:00PM | Pier 4
+              {competition.hosts.length > 0 && (
+                <p class="font-spartan text-xl font-semibold leading-[1.4] text-ink sm:text-[24px] sm:leading-[35px]">
+                  {hostLine(competition.hosts)}
+                </p>
+              )}
+              <p class="font-spartan text-xl font-semibold leading-[1.4] text-ink sm:text-[24px] sm:leading-[35px]">
+                {competition.when}
               </p>
-              <p class="mt-4 text-[0.95rem] leading-7 text-ink/90">{blurb}</p>
-              <a
-                href="#"
-                class="mt-6 inline-flex rounded-md bg-[#ddd0f8] px-4 py-2 text-sm font-semibold text-ink transition hover:bg-lilac"
-              >
-                Sign up here!
-              </a>
+              <p class="mt-6 whitespace-pre-line text-[0.98rem] leading-7 text-ink/90">
+                {competition.description}
+              </p>
+              {
+                competition.signup ? (
+                  <a
+                    href={competition.signup}
+                    target="_blank"
+                    rel="noreferrer"
+                    class="mt-8 inline-flex rounded-md bg-[#C9CCFF] px-5 py-2.5 font-spartan text-base font-semibold text-ink transition hover:bg-[#b7bbf7]"
+                  >
+                    Sign up here!
+                  </a>
+                ) : (
+                  <span class="mt-8 inline-flex rounded-md bg-[#C9CCFF] px-5 py-2.5 font-spartan text-base font-semibold text-ink">
+                    Sign up here!
+                  </span>
+                )
+              }
             </div>
-            <div class="hidden bg-ink/10 lg:block" aria-hidden="true" />
-            <div class="relative">
-              <div
-                class="absolute top-0 right-0 h-12 w-14 bg-lilac"
-                role="img"
-                aria-label="Competition image coming soon"
-              />
-              <div class="flex flex-wrap justify-center gap-4 pt-16">
-                {Array.from({ length: 3 }).map(() => (
-                  <div
-                    class="aspect-square w-28 bg-lilac sm:w-32"
-                    role="img"
-                    aria-label="Competition host photo coming soon"
-                  />
-                ))}
+            {competition.hosts.length > 0 && (
+              <div class="hidden bg-ink/15 lg:block" aria-hidden="true" />
+            )}
+            {competition.hosts.length > 0 && (
+              <div class="relative min-w-0">
+                <Image
+                  src={competition.stamp}
+                  alt=""
+                  width={119}
+                  class="pointer-events-none absolute top-0 right-0 w-16 sm:w-20"
+                  aria-hidden="true"
+                />
+                <PersonGrid
+                  count={competition.hosts.length}
+                  maxColumns={3}
+                  width="full"
+                  class="pt-28 sm:pt-36"
+                >
+                  {competition.hosts.map((host) => (
+                    <PersonCard
+                      name={host.name}
+                      title={host.title}
+                      bio={host.bio}
+                      image={host.image}
+                      pronouns={host.pronouns}
+                      preferredName={host.preferredName}
+                      objectPosition={host.objectPosition}
+                      dialogPrefix="competition"
+                      widthClass="w-40 sm:w-48"
+                    />
+                  ))}
+                </PersonGrid>
               </div>
-            </div>
+            )}
           </div>
         </article>
       ))
     }
-  -->
+  </div>
 </SectionLayout>

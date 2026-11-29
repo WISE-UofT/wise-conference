@@ -12,6 +12,9 @@ import andrea from "../../assets/panels/Global _ Andrea Hemmerich.jpg";
 import rebecca from "../../assets/panels/Global _ Rebecca Alcock.jpg";
 import adriana from "../../assets/panels/Global _ Adriana Diaz Lozano Patino.jpg";
 import erica from "../../assets/panels/Global _ Erica Di Ruggiero.jpg";
+import olivia from "../../assets/panels/AI _ Olivia Markham.jpg";
+import danielle from "../../assets/panels/AI _ Danielle Goldfarb.jpg";
+import tiffany from "../../assets/panels/AI _ Tiffany Costas.jpg";
 import lucy from "../../assets/panels/Space _ Lucy Ma.jpg";
 import silvia from "../../assets/panels/Strategy _ Silvia Stanica.jpg";
 import rabbitLeap from "../../assets/illustrations/rabbit-leap-space.png";
@@ -88,11 +91,26 @@ const neuroDescription =
       description="As AI rapidly advances, what should we be building, who should shape its future, and what responsibilities come with it? Bringing together perspectives from research, industry, ethics, and policy, this panel will explore the opportunities, risks, and open questions shaping the next era of AI."
     />
     <PersonGrid count={4} class="justify-self-center gap-x-6 md:justify-self-end">
-      {
-        Array.from({ length: 4 }).map(() => (
-          <PersonCard name="To be announced" announced={false} />
-        ))
-      }
+      <PersonCard
+        {...panelists["Olivia Markham"]}
+        name="Olivia Markham"
+        title="Machine Learning Engineer @ Cohere"
+        image={olivia}
+        objectPosition="center 30%"
+      />
+      <PersonCard
+        {...panelists["Danielle Goldfarb"]}
+        name="Danielle Goldfarb"
+        title="Senior Fellow @ Centre for International Governance Innovation"
+        image={danielle}
+      />
+      <PersonCard
+        {...panelists["Tiffany Costas"]}
+        name="Tiffany Costas"
+        title="Data Analyst @ Arcadis"
+        image={tiffany}
+      />
+      <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
 
