@@ -3,17 +3,20 @@ import SectionLayout from "../../layouts/SectionLayout.astro";
 import PersonCard from "../speakers/PersonCard.astro";
 import PersonGrid from "../speakers/PersonGrid.astro";
 import PanelCopy from "../speakers/PanelCopy.astro";
-import garene from "../../assets/panels/BCI & Neurotech _ Garene Matossian.jpg";
-import susannah from "../../assets/panels/BCI & Neurotech _ Susannah Van Damme.jpg";
-import fatima from "../../assets/panels/Sustainability _ Fatima Crerar.png";
-import marianne from "../../assets/panels/Sustainability _ Marianne Hatzopoulou.jpg";
-import nicole from "../../assets/panels/Sustainability _ Nicole Kohoko.jpeg";
-import andrea from "../../assets/panels/Global _ Andrea Hemmerich.jpg";
-import rebecca from "../../assets/panels/Global _ Rebecca Alcock.jpg";
-import adriana from "../../assets/panels/Global _ Adriana Diaz Lozano Patino.jpg";
-import erica from "../../assets/panels/Global _ Erica Di Ruggiero.jpg";
-import lucy from "../../assets/panels/Space _ Lucy Ma.jpg";
-import silvia from "../../assets/panels/Strategy _ Silvia Stanica.jpg";
+import garene from "../../assets/panels/BCI & Neurotech _ Garene Matossian.webp";
+import susannah from "../../assets/panels/BCI & Neurotech _ Susannah Van Damme.webp";
+import fatima from "../../assets/panels/Sustainability _ Fatima Crerar.webp";
+import marianne from "../../assets/panels/Sustainability _ Marianne Hatzopoulou.webp";
+import nicole from "../../assets/panels/Sustainability _ Nicole Kohoko.webp";
+import andrea from "../../assets/panels/Global _ Andrea Hemmerich.webp";
+import rebecca from "../../assets/panels/Global _ Rebecca Alcock.webp";
+import adriana from "../../assets/panels/Global _ Adriana Diaz Lozano Patino.webp";
+import erica from "../../assets/panels/Global _ Erica Di Ruggiero.webp";
+import olivia from "../../assets/panels/AI _ Olivia Markham.webp";
+import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
+import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
+import lucy from "../../assets/panels/Space _ Lucy Ma.webp";
+import silvia from "../../assets/panels/Strategy _ Silvia Stanica.webp";
 import rabbitLeap from "../../assets/illustrations/rabbit-leap-space.png";
 import rabbitSitPale from "../../assets/illustrations/rabbit-sit-light.png";
 import rabbit from "../../assets/illustrations/keynote-rabbit.png";
@@ -88,11 +91,26 @@ const neuroDescription =
       description="As AI rapidly advances, what should we be building, who should shape its future, and what responsibilities come with it? Bringing together perspectives from research, industry, ethics, and policy, this panel will explore the opportunities, risks, and open questions shaping the next era of AI."
     />
     <PersonGrid count={4} class="justify-self-center gap-x-6 md:justify-self-end">
-      {
-        Array.from({ length: 4 }).map(() => (
-          <PersonCard name="To be announced" announced={false} />
-        ))
-      }
+      <PersonCard
+        {...panelists["Olivia Markham"]}
+        name="Olivia Markham"
+        title="Machine Learning Engineer @ Cohere"
+        image={olivia}
+        objectPosition="center 30%"
+      />
+      <PersonCard
+        {...panelists["Danielle Goldfarb"]}
+        name="Danielle Goldfarb"
+        title="Senior Fellow @ Centre for International Governance Innovation"
+        image={danielle}
+      />
+      <PersonCard
+        {...panelists["Tiffany Costas"]}
+        name="Tiffany Costas"
+        title="Data Analyst @ Arcadis"
+        image={tiffany}
+      />
+      <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
 

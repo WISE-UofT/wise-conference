@@ -16,6 +16,7 @@ interface Props {
   dialogPrefix?: string;
   badge?: ImageMetadata;
   badgeClass?: string;
+  widthClass?: string;
 }
 
 const {
@@ -32,6 +33,7 @@ const {
   dialogPrefix = "bio",
   badge,
   badgeClass = "w-20 -translate-y-[58%]",
+  widthClass,
 } = Astro.props;
 
 const dialogId = `${dialogPrefix}-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
@@ -46,7 +48,7 @@ const titleClass = "mt-0.5 block text-xs leading-snug text-ink/75";
 <figure
   class:list={[
     "max-w-full shrink-0 text-center",
-    size === "lg" ? "w-48 sm:w-56" : "w-[9.25rem]",
+    widthClass ?? (size === "lg" ? "w-48 sm:w-56" : "w-[9.25rem]"),
   ]}
 >
   {
