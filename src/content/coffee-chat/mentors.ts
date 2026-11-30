@@ -48,5 +48,9 @@ I can give advice to anyone who is interested in the mining industry in general,
     title: "Postdoctoral Fellow @ Centre for Global Engineering",
     bio: panelists["Rebecca Alcock"].bio,
   },
-  { name: "To be announced", announced: false },
+  {
+    name: "Mahedah Amjad",
+    title: "Graduate Trainee @ Kinectrics",
+    bio: "Mahedah is a 2T1+PEY graduate from Mechanical Engineering with a minor in Sustainable Energy. Mahedah completed her PEY at Ontario Power Generation. After graduation, Mahedah joined Kinectrics through its Graduate Trainee program completing rotations in Inspection and Maintenance department, Project Management, Medical Isotopes and Design Engineering. Mahedah looks forward to sharing insights about the nuclear industry, career development and professional journey with WISE!",
+  },
 ];
