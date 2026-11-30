@@ -1,7 +1,7 @@
 {
   "EARLYBIRD": {
     "limit": 50,
-    "available": 48
+    "available": 49
   },
   "TMU_ARCH_DESENG27": {
     "limit": 25,
@@ -9,7 +9,7 @@
   },
   "TMU_GRAD_ARCH_DESENG27": {
     "limit": 10,
-    "available": 9
+    "available": 8
   },
   "UOFT_ARTSCI27": {
     "limit": 10,
@@ -33,7 +33,7 @@
   },
   "UOFT_ENG27": {
     "limit": 170,
-    "available": 146
+    "available": 142
   },
   "UOFT_ENV27": {
     "limit": 2,
@@ -41,7 +41,7 @@
   },
   "UOFT_MATH27": {
     "limit": 5,
-    "available": 4
+    "available": 3
   },
   "UOFT_PHARM27": {
     "limit": 5,
@@ -57,6 +57,6 @@
   },
   "UOFT_UTM27": {
     "limit": 25,
-    "available": 24
+    "available": 23
   }
 }
