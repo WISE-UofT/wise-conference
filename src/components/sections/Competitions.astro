@@ -8,6 +8,7 @@ import erin from "../../assets/competitions/Erin Ricaloglu.webp";
 import dream from "../../assets/competitions/Dream Tuitt-Barnes.webp";
 import clara from "../../assets/competitions/Clara Phillips.webp";
 import joy from "../../assets/competitions/joy-xia.webp";
+import jennifer from "../../assets/competitions/Jennifer Farmer.webp";
 
 import stampMountains from "../../assets/competitions/stamp-mountains.png";
 import stampSky from "../../assets/competitions/stamp-sky.png";
@@ -49,7 +50,7 @@ Final deliverables include a working software application and a live presentatio
 Submitting this form enters you or your team into the selection pool, and we will reach out with the Devpost link if you are selected to participate.
 
 Only students are eligible to participate, and a valid WISENC 2027 conference ticket is required for all competing team members.
-Prizes: TBD`,
+`,
   },
   {
     name: "5 Minute Thesis (5MT)",
@@ -63,6 +64,12 @@ Prizes: TBD`,
         objectPosition: "center 46%",
         bio: "Erin Ricaloglu is a PhD student in Behavioural Neuroscience at the University of Toronto, where she studies the role of epigenetics in memory and Alzheimer’s disease. Her research explores how changes in gene regulation contribute to brain function and neurodegeneration. Outside of the lab, she is passionate about making science more accessible and supporting young women pursuing careers in STEM. Erin looks forward to connecting with students and hearing about their research and ideas at WISENC 2027.",
       },
+      {
+        name: "Jennifer Farmer",
+        title: "",
+        image: jennifer,
+        bio: "",
+      },
     ],
     description: `Deadline: Make sure to register by 31 December, 2026 11:59PM.
 
@@ -72,7 +79,7 @@ Only one static slide is permitted.
 No additional electronic media or props are allowed.
 Presentations are limited to 5 minutes maximum and competitors exceeding 5 minutes will face a penalty.
 Presentations will be assessed on communication, comprehension, engagement and quality of work.
-Prizes: TBD`,
+`,
   },
   {
     name: "Poster Fair",
@@ -104,7 +111,7 @@ The event’s structure will allow participants to walk freely around the room a
 Participants will be assigned a 15 minute judging slot during which they must be present at their posters.
 Those who wish to present work done alongside a PI or in any lab must get permission from their supervisors to present their research.
 Posters will be judged based on presentation skills, poster visuals, and research competence.
-Prizes: TBD`,
+`,
   },
   {
     name: "WISE x UTAT Electrical Circuit Competition",
@@ -125,7 +132,7 @@ WISE is thrilled to be collaborating with the University of Toronto Aerospace Te
 
 Students will work in teams of 3–4.
 Team solutions will be judged by UTAT executives.
-Prizes: TBD`,
+`,
   },
 ];
 
@@ -187,22 +194,10 @@ function hostLine(hosts: Host[]) {
               <p class="mt-6 whitespace-pre-line text-[0.98rem] leading-7 text-ink/90">
                 {competition.description}
               </p>
-              {
-                competition.signup ? (
-                  <a
-                    href={competition.signup}
-                    target="_blank"
-                    rel="noreferrer"
-                    class="mt-8 inline-flex rounded-md bg-[#C9CCFF] px-5 py-2.5 font-spartan text-base font-semibold text-ink transition hover:bg-[#b7bbf7]"
-                  >
-                    Sign up here!
-                  </a>
-                ) : (
-                  <span class="mt-8 inline-flex rounded-md bg-[#C9CCFF] px-5 py-2.5 font-spartan text-base font-semibold text-ink">
-                    Sign up here!
-                  </span>
-                )
-              }
+              <p class="mt-4 text-[0.98rem] leading-7 font-bold text-ink">
+                In order to sign up, you must first purchase a WISENC 2027 conference ticket. Sign up links can be found in the confirmation email after you purchase your ticket.
+              </p>
+              <p class="mt-4 text-[0.98rem] leading-7 text-ink/90">Prizes: TBD</p>
             </div>
             {competition.hosts.length > 0 && (
               <div class="hidden bg-ink/15 lg:block" aria-hidden="true" />
