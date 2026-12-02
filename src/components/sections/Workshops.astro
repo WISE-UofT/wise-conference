@@ -103,6 +103,13 @@ const images: Record<string, ImageMetadata> = {
                 {group.description}
               </p>
               {
+                group.note && (
+                  <p class="text-[0.95rem] leading-7 text-ink/90 italic">
+                    {group.note}
+                  </p>
+                )
+              }
+              {
                 group.requirements && (
                   <div class="text-[0.95rem] leading-7 text-ink/90">
                     <p class="font-semibold text-ink">Requirements/Additional info</p>

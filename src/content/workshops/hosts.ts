@@ -15,6 +15,7 @@ export interface WorkshopGroup {
   time?: string;
   hidden?: boolean;
   requirements?: string;
+  note?: string;
 }
 
 export const workshopGroups: WorkshopGroup[] = [
@@ -24,6 +25,7 @@ export const workshopGroups: WorkshopGroup[] = [
     time: "Saturday, 10:30AM - 12:00PM | Pier 5",
     description:
       "Groceries keep getting pricier, and between classes, work, and everything else, cooking can feel like one more thing on the list. In this interactive session, I’ll share simple strategies I use with clients to eat well, spend less, and plan meals in minutes. You’ll swap ideas with other students and leave with a plan you’ll actually use.",
+    note: "Please bring a phone and a pen if you are interested in attending this workshop.",
     hosts: [
       {
         name: "Néma McGlynn",
@@ -113,6 +115,7 @@ export const workshopGroups: WorkshopGroup[] = [
       "Sarah Haines and Amy (Tianyuan) Li - Assistant Professors",
     description:
       "There are many options to think about when you're considering your career post undergraduate. A very promising option is grad school, but how do you know this is right for you? In this workshop, we will share our own experiences with research and graduate studies, and talk through the concerns that often come up when students consider this path. Through a few guided activities, you will reflect on your values and interests and think about what day-to-day research life looks like. We will also discuss practical things to consider, such as finding a supervisor, scholarships and share some ways to gain early research experiences. We may not give you a clear answer by the end, but we hope to help you think it through.",
+    note: "Please bring a phone or laptop if you are interested in attending this workshop.",
     hosts: [
       {
         name: "Sarah Haines",
@@ -151,6 +154,7 @@ This workshop will encourage you to ask these (and more) questions using a gener
     time: "Sunday, 3:00PM - 4:30PM | Pier 4",
     description:
       "Explore where surgery and engineering meet in this hands-on workshop led by the Women in Surgery Initiative (FMWC). Learn basic suturing, test your coordination in a laparoscopic skills challenge, and discover how technology shapes surgical care. Meet women in medicine and surgery, hear about their career paths, and ask your questions. ",
+    note: "Supplies are limited, and participation will be on a first-come, first-served basis! Please bring a phone if you are interested in attending this workshop.",
     hosts: [
       {
         name: "Rukevwe Inikori",

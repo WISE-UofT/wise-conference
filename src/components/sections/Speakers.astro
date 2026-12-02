@@ -18,6 +18,8 @@ import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
 import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
 import lucy from "../../assets/panels/Space _ Lucy Ma.webp";
 import silvia from "../../assets/panels/Strategy _ Silvia Stanica.webp";
+import aidan from "../../assets/panels/Strategy _ Aidan Cornhill.webp";
+import diana from "../../assets/panels/Strategy _ Diana Simons.webp";
 import rabbitLeap from "../../assets/illustrations/rabbit-leap-space.png";
 import rabbitSitPale from "../../assets/illustrations/rabbit-sit-light.png";
 import rabbit from "../../assets/illustrations/keynote-rabbit.png";
@@ -265,11 +267,19 @@ const neuroDescription =
         title="Senior Manager, Scientific Communications @ External Scientific Affairs @ DECIEM"
         image={silvia}
       />
-      {
-        Array.from({ length: 3 }).map(() => (
-          <PersonCard name="To be announced" announced={false} />
-        ))
-      }
+      <PersonCard
+        {...panelists["Aidan Cornhill"]}
+        name="Aidan Cornhill"
+        title="Data Science and Strategy Team @ Birch Hill"
+        image={aidan}
+      />
+      <PersonCard
+        {...panelists["Diana Simons"]}
+        name="Diana Simons"
+        title="Manager of Commercial Capabilities Delivery @ Four Seasons Hotels and Resorts"
+        image={diana}
+      />
+      <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
 </SectionLayout>
