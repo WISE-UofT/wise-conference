@@ -1,15 +1,15 @@
 {
   "EARLYBIRD": {
     "limit": 50,
-    "available": 49
+    "available": 48
   },
   "TMU_ARCH_DESENG27": {
     "limit": 25,
-    "available": 11
+    "available": 9
   },
   "TMU_GRAD_ARCH_DESENG27": {
     "limit": 10,
-    "available": 8
+    "available": 2
   },
   "UOFT_ARTSCI27": {
     "limit": 10,
@@ -21,7 +21,7 @@
   },
   "UOFT_CHEM27": {
     "limit": 10,
-    "available": 5
+    "available": 4
   },
   "UOFT_COMPSCI27": {
     "limit": 12,
@@ -33,7 +33,7 @@
   },
   "UOFT_ENG27": {
     "limit": 170,
-    "available": 142
+    "available": 141
   },
   "UOFT_ENV27": {
     "limit": 2,
@@ -49,14 +49,14 @@
   },
   "UOFT_PHYSICS27": {
     "limit": 20,
-    "available": 10
+    "available": 0
   },
   "UOFT_STATS27": {
     "limit": 20,
-    "available": 15
+    "available": 12
   },
   "UOFT_UTM27": {
     "limit": 25,
-    "available": 23
+    "available": 0
   }
 }
