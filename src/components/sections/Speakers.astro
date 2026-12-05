@@ -16,7 +16,13 @@ import erica from "../../assets/panels/Global _ Erica Di Ruggiero.webp";
 import olivia from "../../assets/panels/AI _ Olivia Markham.webp";
 import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
 import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
+import zixin from "../../assets/panels/AI _ Zixin Zhao.webp";
+import sarah from "../../assets/panels/Leadership _ Sarah Haines.webp";
+import kaitlin from "../../assets/panels/Leadership _ Kaitlin Carroll.webp";
+import sage from "../../assets/panels/Leadership _ Sage Franco.webp";
 import lucy from "../../assets/panels/Space _ Lucy Ma.webp";
+import florencia from "../../assets/panels/Space _ Florencia Rios Nicolas.webp";
+import sharvani from "../../assets/panels/Space _ Sharvani Yadav.webp";
 import silvia from "../../assets/panels/Strategy _ Silvia Stanica.webp";
 import aidan from "../../assets/panels/Strategy _ Aidan Cornhill.webp";
 import diana from "../../assets/panels/Strategy _ Diana Simons.webp";
@@ -113,7 +119,12 @@ const neuroDescription =
         title="Data Analyst @ Arcadis"
         image={tiffany}
       />
-      <PersonCard name="To be announced" announced={false} />
+      <PersonCard
+        {...panelists["Zixin Zhao"]}
+        name="Zixin Zhao"
+        title="PhD Student, Computer Science @ University of Toronto"
+        image={zixin}
+      />
     </PersonGrid>
   </div>
 
@@ -172,9 +183,25 @@ const neuroDescription =
       description="Bringing together women across industry, academia, startups, non-profits, and policy, this panel will explore the different ways STEM careers can create impact. Speakers will reflect on their career journeys, what led them to where they are today, how their definitions of meaningful work and success have evolved, and how they have used leadership to create change in their fields and communities."
     />
     <PersonGrid count={4} class="justify-self-center gap-x-6 md:justify-self-end">
-      <PersonCard name="To be announced" announced={false} />
-      <PersonCard name="To be announced" announced={false} />
-      <PersonCard name="To be announced" announced={false} />
+      <PersonCard
+        {...panelists["Sarah Haines"]}
+        name="Sarah Haines"
+        title="Assistant Professor, Civil and Mineral Engineering @ University of Toronto"
+        image={sarah}
+        dialogPrefix="panel"
+      />
+      <PersonCard
+        {...panelists["Kaitlin Carroll"]}
+        name="Kaitlin Carroll"
+        title="Senior Retrofit Services Manager @ TAF"
+        image={kaitlin}
+      />
+      <PersonCard
+        {...panelists["Sage Franco"]}
+        name="Sage Franco"
+        title="Data Engineering Analyst @ Arcadis"
+        image={sage}
+      />
       <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
@@ -241,11 +268,19 @@ const neuroDescription =
         title="4th year PhD, Associate Director @ Canadian Space Health Research Network"
         image={lucy}
       />
-      {
-        Array.from({ length: 3 }).map(() => (
-          <PersonCard name="To be announced" announced={false} />
-        ))
-      }
+      <PersonCard
+        {...panelists["Florencia Rios Nicolas"]}
+        name="Florencia Rios Nicolas"
+        title="Space Systems Design Engineer @ MDA Space"
+        image={florencia}
+      />
+      <PersonCard
+        {...panelists["Sharvani Yadav"]}
+        name="Sharvani Yadav"
+        title="Systems Engineering Intern @ Kepler Communications"
+        image={sharvani}
+      />
+      <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
 
