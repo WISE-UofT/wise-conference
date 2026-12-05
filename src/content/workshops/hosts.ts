@@ -58,7 +58,7 @@ export const workshopGroups: WorkshopGroup[] = [
     title: "From Data to Decisions: CCM Hockey’s Next Big Play",
     subtitle:
       "Kelly Chang, Nick Vukelic, Margaux Roncière, Karen Zhan, and Grace Lin - Data Science and Strategy Team @ Birch Hill Equity Partners",
-    time: "Saturday, 10:30AM - 12:00PM | Pier 4",
+    time: "Saturday, 1:00PM - 2:30PM | Pier 5",
     description:
       "Join Birch Hill Data Science & Strategy for a hands-on workshop where you’ll use data to tackle a real-world growth challenge for CCM Hockey, a former Birch Hill portfolio company. Working in teams, you’ll break down what drives the company’s revenue, choose which data to investigate, and uncover where its biggest growth opportunity lies. Learn how our team turns data into strategy using structured problem solving, market analysis, and key performance metrics. This workshop is perfect for students interested in data-driven decision making, business strategy, and real-world problem solving. No hockey knowledge required!",
     hosts: [
@@ -90,9 +90,9 @@ export const workshopGroups: WorkshopGroup[] = [
     ],
   },
   {
-    hidden: true,
     title: "Motorsports",
     subtitle: "Hosts to be announced",
+    time: "Sunday, 11:00AM - 12:30PM | Pier 4",
     description: "Workshop details and hosts will be announced soon.",
     hosts: [
       {
@@ -113,6 +113,7 @@ export const workshopGroups: WorkshopGroup[] = [
     title: "Is Grad School Right for Me?",
     subtitle:
       "Sarah Haines and Amy (Tianyuan) Li - Assistant Professors",
+    time: "Sunday, 11:00AM - 12:30PM | Pier 5",
     description:
       "There are many options to think about when you're considering your career post undergraduate. A very promising option is grad school, but how do you know this is right for you? In this workshop, we will share our own experiences with research and graduate studies, and talk through the concerns that often come up when students consider this path. Through a few guided activities, you will reflect on your values and interests and think about what day-to-day research life looks like. We will also discuss practical things to consider, such as finding a supervisor, scholarships and share some ways to gain early research experiences. We may not give you a clear answer by the end, but we hope to help you think it through.",
     note: "Please bring a phone or laptop if you are interested in attending this workshop.",
@@ -134,7 +135,7 @@ export const workshopGroups: WorkshopGroup[] = [
   {
     title: "Interdisciplinary Co-creation: How Do We Work Together? A Creative Workshop",
     subtitle: "Roberta Buiani - Assistant Professor, Coordinator of New One program (New College). Director @ ArtSci Salon at The Fields Institute for Research in Mathematical Science",
-    time: "Saturday, 10:30AM - 12:00PM | Pier 4",
+    time: "Sunday, 1:30PM - 3:00PM | Pier 5",
     description:
       `Whether in STEM or in the Arts and Humanities, research does not happen in a vacuum. It has potential to affect your field, your lab, the community or subjects you study. When you do research, you are never on your own: you depend on infrastructures and technologies, you draw on past work, you collaborate with others and establish new relationships all the time. Have you ever interrogated the ethics and sustainability of the research you have been conducting or that you are about to start? Have you ever asked who is going to be affected by your research? What are the long terms consequences of choosing one protocol over another?
 
