@@ -1,13 +1,116 @@
 ---
 import SectionLayout from "../../layouts/SectionLayout.astro";
+import schedule from "../../content/schedule/schedule-content.json";
+
+const typeLabels: Record<string, string> = {
+  keynote: "Keynote",
+  panel: "Panel",
+  workshop: "Workshop",
+  competition: "Competition",
+};
 ---
 
-<SectionLayout title="2027 WISE National Conference Schedule" id="schedule">
-  <p class="text-sm text-ink/70">All times are in Eastern Standard Time (EST).</p>
-  <div
-    class="mt-6 h-64 w-full bg-placeholder md:h-80"
-    role="img"
-    aria-label="Schedule coming soon"
-  >
+<SectionLayout title="2027 WISE National Conference Schedule" id="schedule" align="center">
+  <div slot="background" class="absolute inset-y-0 left-1/2 w-screen -translate-x-1/2 bg-[#f6f7fd]"></div>
+
+  <p class="text-center text-sm text-ink/80 sm:text-base">
+    All times are in Eastern Standard Time (EST). More sessions will be announced.
+  </p>
+
+  <div id="schedule-tabs" hidden role="tablist" aria-label="Conference days" class="my-6">
+    <div role="presentation" class="flex flex-col items-center justify-center gap-2 sm:flex-row">
+      {schedule.map((day, index) => (
+        <button
+          type="button"
+          role="tab"
+          id={`schedule-tab-${index}`}
+          aria-controls={`schedule-day-${index}`}
+          aria-selected={index === 0}
+          tabindex={index === 0 ? 0 : -1}
+          class="w-full max-w-xs cursor-pointer rounded-full bg-purple-dark px-6 py-2.5 font-semibold text-white aria-selected:bg-blue-navy sm:w-64"
+        >
+          {day.date}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  <div class="mx-auto mt-6 max-w-3xl">
+    {schedule.map((day, index) => (
+      <div id={`schedule-day-${index}`} data-schedule-day class="mb-6">
+        <h3 class="mb-2 text-xl font-semibold text-ink">{day.date}</h3>
+        <ol>
+          {day.blocks.map((block) => (
+            <li class="grid gap-2 border-b border-[#99a3c3] py-4 sm:grid-cols-[9rem_1fr] sm:gap-4">
+              <p class="text-sm text-ink sm:text-base">{block.time}</p>
+              <ul class="space-y-4">
+                {block.events.map((event) => (
+                  <li>
+                    <p class="font-semibold text-ink sm:text-lg">
+                      {typeLabels[event.type] ? `${typeLabels[event.type]} - ` : ""}{event.title}
+                    </p>
+                    <p class="text-sm text-purple-dark italic">{event.location}</p>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))}
   </div>
 </SectionLayout>
+
+<script>
+  const tablist = document.getElementById("schedule-tabs");
+  const tabs = Array.from(tablist?.querySelectorAll<HTMLButtonElement>('[role="tab"]') ?? []);
+  const panels = Array.from(document.querySelectorAll<HTMLElement>("#schedule [data-schedule-day]"));
+
+  if (tablist && tabs.length) {
+    function selectDay(selectedIndex: number) {
+      tabs.forEach((tab, index) => {
+        const selected = index === selectedIndex;
+        tab.setAttribute("aria-selected", String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[index].hidden = !selected;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      const panel = panels[index];
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", tab.id);
+      panel.tabIndex = 0;
+      const heading = panel.querySelector("h3");
+      if (heading) heading.hidden = true;
+
+      tab.addEventListener("click", () => selectDay(index));
+      tab.addEventListener("keydown", (event) => {
+        let nextIndex: number;
+        switch (event.key) {
+          case "ArrowLeft":
+            nextIndex = (index + tabs.length - 1) % tabs.length;
+            break;
+          case "ArrowRight":
+            nextIndex = (index + 1) % tabs.length;
+            break;
+          case "Home":
+            nextIndex = 0;
+            break;
+          case "End":
+            nextIndex = tabs.length - 1;
+            break;
+          default:
+            return;
+        }
+
+        event.preventDefault();
+        selectDay(nextIndex);
+        tabs[nextIndex].focus();
+      });
+    });
+
+    selectDay(0);
+    tablist.hidden = false;
+  }
+</script>
