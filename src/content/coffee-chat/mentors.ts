@@ -5,6 +5,9 @@ export interface CoffeeChatMentor {
   title?: string;
   bio?: string;
   announced?: boolean;
+  preferredName?: string;
+  pronouns?: string;
+  objectPosition?: string;
 }
 
 export const coffeeChatMentors: CoffeeChatMentor[] = [
@@ -52,5 +55,36 @@ I can give advice to anyone who is interested in the mining industry in general,
     name: "Mahedah Amjad",
     title: "Graduate Trainee @ Kinectrics",
     bio: "Mahedah is a 2T1+PEY graduate from Mechanical Engineering with a minor in Sustainable Energy. Mahedah completed her PEY at Ontario Power Generation. After graduation, Mahedah joined Kinectrics through its Graduate Trainee program completing rotations in Inspection and Maintenance department, Project Management, Medical Isotopes and Design Engineering. Mahedah looks forward to sharing insights about the nuclear industry, career development and professional journey with WISE!",
+  },
+  {
+    name: "Danielle Goldfarb",
+    title: "Senior Fellow @ Centre for International Governance Innovation",
+    preferredName: panelists["Danielle Goldfarb"].preferredName,
+    pronouns: panelists["Danielle Goldfarb"].pronouns,
+    bio: panelists["Danielle Goldfarb"].bio,
+  },
+  {
+    name: "Tiffany Costas",
+    title: "Data Analyst @ Arcadis",
+    preferredName: panelists["Tiffany Costas"].preferredName,
+    pronouns: panelists["Tiffany Costas"].pronouns,
+    bio: panelists["Tiffany Costas"].bio,
+  },
+  {
+    name: "Florencia Rios Nicolas",
+    title: "Space Systems Design Engineer @ MDA Space",
+    bio: panelists["Florencia Rios Nicolas"].bio,
+  },
+  {
+    name: "Clara Phillips",
+    title: "Postdoctoral Fellow @ University of Toronto",
+    objectPosition: "center 32%",
+    bio: "Clara Phillips is a Postdoctoral Fellow at the University of Toronto, supported by NSERC and the UHN Canada Leads program. She completed her PhD in Mechanical and Industrial Engineering at the University of Toronto in 2026. Her research combines structural testing and design of lower-limb prosthetic sockets to (1) increase the successful uptake of 3D printing in clinical workflows, and (2) design more comfortable, better-fitting devices for people with limb loss. She works closely with clinicians and industry partners to move these advances from the lab into practice.",
+  },
+  {
+    name: "Erin Ricaloglu",
+    title: "PhD Student, Behavioural Neuroscience @ University of Toronto",
+    objectPosition: "center 46%",
+    bio: "Erin Ricaloglu is a PhD student in Behavioural Neuroscience at the University of Toronto, where she studies the role of epigenetics in memory and Alzheimer’s disease. Her research explores how changes in gene regulation contribute to brain function and neurodegeneration. Outside of the lab, she is passionate about making science more accessible and supporting young women pursuing careers in STEM. Erin looks forward to connecting with students and hearing about their research and ideas at WISENC 2027.",
   },
 ];

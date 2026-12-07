@@ -7,6 +7,11 @@ import PersonGrid from "../speakers/PersonGrid.astro";
 import { coffeeChatMentors } from "../../content/coffee-chat/mentors";
 import ania from "../../assets/speakers/ania-harlick.webp";
 import rebecca from "../../assets/panels/Global _ Rebecca Alcock.webp";
+import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
+import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
+import florencia from "../../assets/panels/Space _ Florencia Rios Nicolas.webp";
+import clara from "../../assets/competitions/Clara Phillips.webp";
+import erin from "../../assets/competitions/Erin Ricaloglu.webp";
 import coffeeChatEllipseLeft from "../../assets/illustrations/coffee-chat-ellipse-left.svg";
 import coffeeChatEllipseTop from "../../assets/illustrations/coffee-chat-ellipse-top.svg";
 import coffeeChatPath from "../../assets/illustrations/coffee-chat-path.svg";
@@ -19,6 +24,11 @@ const uploaded = import.meta.glob<ImageMetadata>(
 const fallbacks: Record<string, ImageMetadata> = {
   "Ania Harlick": ania,
   "Rebecca Alcock": rebecca,
+  "Danielle Goldfarb": danielle,
+  "Tiffany Costas": tiffany,
+  "Florencia Rios Nicolas": florencia,
+  "Clara Phillips": clara,
+  "Erin Ricaloglu": erin,
 };
 
 function uploadedFor(name: string) {
@@ -84,6 +94,9 @@ function uploadedFor(name: string) {
           announced={mentor.announced}
           title={mentor.title}
           bio={mentor.bio}
+          preferredName={mentor.preferredName}
+          pronouns={mentor.pronouns}
+          objectPosition={mentor.objectPosition}
           image={uploadedFor(mentor.name)}
           dialogPrefix="coffee-chat"
         />
