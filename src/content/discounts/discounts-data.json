@@ -33,7 +33,7 @@
   },
   "UOFT_ENG27": {
     "limit": 170,
-    "available": 134
+    "available": 133
   },
   "UOFT_ENV27": {
     "limit": 2,
@@ -41,7 +41,7 @@
   },
   "UOFT_MATH27": {
     "limit": 5,
-    "available": 1
+    "available": 2
   },
   "UOFT_PHARM27": {
     "limit": 5,
@@ -49,11 +49,11 @@
   },
   "UOFT_PHYSICS27": {
     "limit": 20,
-    "available": 0
+    "available": 1
   },
   "UOFT_STATS27": {
     "limit": 20,
-    "available": 9
+    "available": 5
   },
   "UOFT_UTM27": {
     "limit": 25,
