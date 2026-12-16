@@ -5,6 +5,8 @@ import PersonGrid from "../speakers/PersonGrid.astro";
 import PanelCopy from "../speakers/PanelCopy.astro";
 import garene from "../../assets/panels/BCI & Neurotech _ Garene Matossian.webp";
 import susannah from "../../assets/panels/BCI & Neurotech _ Susannah Van Damme.webp";
+import sorenza from "../../assets/panels/BCI & Neurotech _ Sorenza Bastiaens.webp";
+import alison from "../../assets/panels/BCI & Neurotech _ Alison Smith.webp";
 import fatima from "../../assets/panels/Sustainability _ Fatima Crerar.webp";
 import marianne from "../../assets/panels/Sustainability _ Marianne Hatzopoulou.webp";
 import nicole from "../../assets/panels/Sustainability _ Nicole Kohoko.webp";
@@ -29,6 +31,7 @@ import diana from "../../assets/panels/Strategy _ Diana Simons.webp";
 import rabbitLeap from "../../assets/illustrations/rabbit-leap-space.png";
 import rabbitSitPale from "../../assets/illustrations/rabbit-sit-light.png";
 import rabbit from "../../assets/illustrations/keynote-rabbit.png";
+import imogen from "../../assets/speakers/imogen-coe.webp";
 import PanelScene from "../speakers/PanelScene.astro";
 import { Image } from "astro:assets";
 import { panelists } from "../../content/speakers/panelists";
@@ -49,7 +52,13 @@ const neuroDescription =
         Keynotes
       </h3>
       <PersonGrid count={2} class="gap-x-8">
-        <PersonCard name="To be announced" announced={false} size="lg" />
+        <PersonCard
+          {...panelists["Imogen R. Coe"]}
+          name="Imogen R. Coe"
+          title="Professor of Chemistry and Biology @ Toronto Metropolitan University"
+          image={imogen}
+          size="lg"
+        />
         <PersonCard name="To be announced" announced={false} size="lg" />
       </PersonGrid>
     </div>
@@ -84,11 +93,18 @@ const neuroDescription =
         title="Occupational Therapist, Team Lead @ Holland Bloorview Kids Rehabilitation Hospital"
         image={susannah}
       />
-      {
-        Array.from({ length: 2 }).map(() => (
-          <PersonCard name="To be announced" announced={false} />
-        ))
-      }
+      <PersonCard
+        {...panelists["Sorenza Bastiaens"]}
+        name="Sorenza Bastiaens"
+        title="Manager of AI & Neurotechnology @ Vielight Inc."
+        image={sorenza}
+      />
+      <PersonCard
+        {...panelists["Alison Smith"]}
+        name="Alison Smith"
+        title="CEO and Co-founder @ SIGNL Neurotech"
+        image={alison}
+      />
     </PersonGrid>
   </div>
 
@@ -202,7 +218,11 @@ const neuroDescription =
         title="Data Engineering Analyst @ Arcadis"
         image={sage}
       />
-      <PersonCard name="To be announced" announced={false} />
+      <PersonCard
+        {...panelists["Sheida Amirnavaei"]}
+        name="Sheida Amirnavaei"
+        title="Senior Staff Engineer @ AMD"
+      />
     </PersonGrid>
   </div>
 
