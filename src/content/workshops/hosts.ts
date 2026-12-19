@@ -35,6 +35,20 @@ export const workshopGroups: WorkshopGroup[] = [
     ],
   },
   {
+    title: "From M&M's to the Milky Way: An Introduction to Bayesian Statistics",
+    subtitle: "Dr. Gwendolyn Eadie",
+    time: "Saturday, 10:30AM - 12:00PM | Harbour Ballroom",
+    description:
+      "Join me for an introduction to life as an academic, researcher, and person. I'll share a bit about my career journey, which started in professional figure skating and ultimately led to an academic career in astrostatistics, where I study the Milky Way, stars, and fast radio bursts. Following this, we'll do a hands-on workshop using chocolate M&M's to explore the basics of Bayesian statistics, a powerful approach to learning from data and quantifying uncertainty. Through this interactive experiment, you'll discover how we can combine what we believe before seeing the data with new observations to update our beliefs about the world. Whether you're curious about data science, scientific research, or simply want to see how statisticians think, you'll get to experiment with real data, make predictions, and see Bayesian reasoning in action. And yes, you get to play with (and eat!) M&M's along the way.",
+    hosts: [
+      {
+        name: "Gwendolyn Eadie",
+        title: "",
+        bio: "Join me for an introduction to life as an academic, researcher, and person. I'll share a bit about my career journey, which started in professional figure skating and ultimately led to an academic career in astrostatistics, where I study the Milky Way, stars, and fast radio bursts. Following this, we'll do a hands-on workshop using chocolate M&M's to explore the basics of Bayesian statistics, a powerful approach to learning from data and quantifying uncertainty. Through this interactive experiment, you'll discover how we can combine what we believe before seeing the data with new observations to update our beliefs about the world. Whether you're curious about data science, scientific research, or simply want to see how statisticians think, you'll get to experiment with real data, make predictions, and see Bayesian reasoning in action. And yes, you get to play with (and eat!) M&M's along the way.",
+      },
+    ],
+  },
+  {
     hidden: true,
     title: "Workshop to be announced",
     subtitle: "Hosts to be announced",
