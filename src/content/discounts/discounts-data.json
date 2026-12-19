@@ -1,7 +1,7 @@
 {
   "EARLYBIRD": {
     "limit": 50,
-    "available": 45
+    "available": 41
   },
   "TMU_ARCH_DESENG27": {
     "limit": 25,
@@ -33,7 +33,7 @@
   },
   "UOFT_ENG27": {
     "limit": 170,
-    "available": 133
+    "available": 127
   },
   "UOFT_ENV27": {
     "limit": 2,
