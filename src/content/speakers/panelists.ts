@@ -59,11 +59,6 @@ Nicole has been instrumental in SNG's growth since its launch in 2015. As a memb
     pronouns: "she/her",
     bio: "Olivia is a machine learning engineer at Cohere, where she works on post-training large language models. Her work focuses on training/sandbox infrastructure, data pipelines, and reinforcement learning, spanning both the engineering systems and research methods involved in improving model performance. She previously studied Mechatronics Engineering at the University of Waterloo before taking a leave of absence to join Cohere.",
   },
-  "Danielle Goldfarb": {
-    preferredName: "Danielle",
-    pronouns: "she/her",
-    bio: "Danielle Goldfarb is an expert and advisor on the digital economy, international trade, public policy, and the use of AI and real-time data for public policy intelligence. She is the author or co-author of more than 100 public policy papers and commentaries including, most recently, The 2025 International AI Safety Report, What AI Advances Mean for Canada’s Trade Strategy and How Canada Should Respond to the US Data Crisis. Danielle is a senior fellow at the Centre for International Governance Innovation and a distinguished fellow at the Asia Pacific Foundation of Canada. She teaches about the use of real-time data and AI advances for public policy intelligence at the University of Toronto and University of Waterloo. Danielle’s TEDx talk, “The Smartest Way to Predict the Future”, is on using new technologies to improve prediction. Danielle was previously VP at Real-Time Interactive Worldwide Intelligence, strategic public policy advisor at Mila–Quebec AI Institute, senior fellow at the Munk School of Global Affairs and Public Policy and led trade and economic policy research at two of Canada’s top public policy think tanks, the Conference Board of Canada and the C.D. Howe Institute.",
-  },
   "Tiffany Costas": {
     preferredName: "Tiffany (TIF-uh-nee KAW-stuhz)",
     pronouns: "she/her",
@@ -127,5 +122,15 @@ She collaborates across hardware and software teams to bridge algorithmic effici
   },
   "Alison Smith": {
     bio: "Dr. Alison Smith, PhD, is a neuroscientist (University of Waterloo) and serial neurotech founder. She is the CEO and co-founder of SIGNL Neurotech, a company developing AI-enabled, closed-loop deep brain stimulation to predict and prevent epileptic seizures. With extensive experience spanning clinical research, medical device development, regulatory strategy, and commercialization, Dr. Smith is passionate about translating advances in neuroscience and artificial intelligence into transformative technologies to treat complex neurological conditions.",
+  },
+  "Anastasiia Prysyazhnyuk": {
+    pronouns: "she/her",
+    bio: "Anastasiia Prysyazhnyuk is an Exploration Scientist at the Canadian Space Agency and Deputy Portfolio Manager of the Health Beyond initiative. With a background in human biology, health informatics, and research in extreme environments, her career has spanned healthcare settings and human spaceflight. Her work focuses on advancing innovative healthcare solutions that address the unique challenges of space exploration while improving healthcare delivery in remote and underserved communities on Earth. Anastasiia is passionate about interdisciplinary collaboration, emerging technologies, and the power of science to improve lives on Earth and beyond",
+  },
+  "Lauren McCabe": {
+    bio: "Lauren McCabe is currently an Associate Director in Wholesale and Commercial Credit Risk at RBC, responsible for adjudication of loans to commercial and corporate banking clients in the Forestry and Chemicals sectors. Prior to her current role, Lauren was an associate in the GRM Rotational Program, where she completed three 6-month terms in each of: COO Office, Commercial Credit (Regional GTA team), and Wholesale Credit (Insurance Companies and Brokers team) before finalizing her full-time role. Lauren has a Bachelor of Health Sciences from Western University and a Master of Management of Innovation from the University of Toronto, where she completed an RBC internship that kickstarted her banking career. Lauren has passed CFA (Chartered Financial Analyst) Levels 1 and 2 and is currently preparing for the third and final level in 2027. In her free time, Lauren is an active reader and recently ran her first half marathon.",
+  },
+  "Paula Mackie": {
+    bio: "Paula Mackie is the Science Development Manager at the Toronto Zoo and works with a team of lab professionals that explore the application of assisted reproductive technologies for endangered species. Shortly after completing an MSc in Zoology at the University of Guelph, Paula started her career as a research assistant in the Reproductive Science labs at the Toronto Zoo and became enthralled with the field of comparative animal physiology. She went on to work at the San Diego Zoo and even spent a few years working in a human IVF clinic before returning to the zoo. From learning to understand hormone patterns to creating embryos in the lab and cryogenically freezing living reproductive cells, she has built a career that combines her childhood dream of helping animals with her love of science.",
   },
 };

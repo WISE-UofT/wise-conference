@@ -57,13 +57,6 @@ I can give advice to anyone who is interested in the mining industry in general,
     bio: "Mahedah is a 2T1+PEY graduate from Mechanical Engineering with a minor in Sustainable Energy. Mahedah completed her PEY at Ontario Power Generation. After graduation, Mahedah joined Kinectrics through its Graduate Trainee program completing rotations in Inspection and Maintenance department, Project Management, Medical Isotopes and Design Engineering. Mahedah looks forward to sharing insights about the nuclear industry, career development and professional journey with WISE!",
   },
   {
-    name: "Danielle Goldfarb",
-    title: "Senior Fellow @ Centre for International Governance Innovation",
-    preferredName: panelists["Danielle Goldfarb"].preferredName,
-    pronouns: panelists["Danielle Goldfarb"].pronouns,
-    bio: panelists["Danielle Goldfarb"].bio,
-  },
-  {
     name: "Tiffany Costas",
     title: "Data Analyst @ Arcadis",
     preferredName: panelists["Tiffany Costas"].preferredName,

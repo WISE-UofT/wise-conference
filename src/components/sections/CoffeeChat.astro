@@ -7,7 +7,6 @@ import PersonGrid from "../speakers/PersonGrid.astro";
 import { coffeeChatMentors } from "../../content/coffee-chat/mentors";
 import ania from "../../assets/speakers/ania-harlick.webp";
 import rebecca from "../../assets/panels/Global _ Rebecca Alcock.webp";
-import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
 import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
 import florencia from "../../assets/panels/Space _ Florencia Rios Nicolas.webp";
 import clara from "../../assets/competitions/Clara Phillips.webp";
@@ -24,7 +23,6 @@ const uploaded = import.meta.glob<ImageMetadata>(
 const fallbacks: Record<string, ImageMetadata> = {
   "Ania Harlick": ania,
   "Rebecca Alcock": rebecca,
-  "Danielle Goldfarb": danielle,
   "Tiffany Costas": tiffany,
   "Florencia Rios Nicolas": florencia,
   "Clara Phillips": clara,
