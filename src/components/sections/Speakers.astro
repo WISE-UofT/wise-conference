@@ -11,12 +11,12 @@ import fatima from "../../assets/panels/Sustainability _ Fatima Crerar.webp";
 import marianne from "../../assets/panels/Sustainability _ Marianne Hatzopoulou.webp";
 import nicole from "../../assets/panels/Sustainability _ Nicole Kohoko.webp";
 import aiping from "../../assets/panels/Sustainability _ Aiping Yu.webp";
+import paula from "../../assets/panels/Sustainability _ Paula Mackie.webp";
 import andrea from "../../assets/panels/Global _ Andrea Hemmerich.webp";
 import rebecca from "../../assets/panels/Global _ Rebecca Alcock.webp";
 import adriana from "../../assets/panels/Global _ Adriana Diaz Lozano Patino.webp";
 import erica from "../../assets/panels/Global _ Erica Di Ruggiero.webp";
 import olivia from "../../assets/panels/AI _ Olivia Markham.webp";
-import danielle from "../../assets/panels/AI _ Danielle Goldfarb.webp";
 import tiffany from "../../assets/panels/AI _ Tiffany Costas.webp";
 import zixin from "../../assets/panels/AI _ Zixin Zhao.webp";
 import sarah from "../../assets/panels/Leadership _ Sarah Haines.webp";
@@ -25,13 +25,16 @@ import sage from "../../assets/panels/Leadership _ Sage Franco.webp";
 import lucy from "../../assets/panels/Space _ Lucy Ma.webp";
 import florencia from "../../assets/panels/Space _ Florencia Rios Nicolas.webp";
 import sharvani from "../../assets/panels/Space _ Sharvani Yadav.webp";
+import anastasiia from "../../assets/panels/Space _ Anastasiia Prysyazhnyuk.webp";
 import silvia from "../../assets/panels/Strategy _ Silvia Stanica.webp";
 import aidan from "../../assets/panels/Strategy _ Aidan Cornhill.webp";
 import diana from "../../assets/panels/Strategy _ Diana Simons.webp";
+import lauren from "../../assets/panels/Strategy _ Lauren McCabe.webp";
 import rabbitLeap from "../../assets/illustrations/rabbit-leap-space.png";
 import rabbitSitPale from "../../assets/illustrations/rabbit-sit-light.png";
 import rabbit from "../../assets/illustrations/keynote-rabbit.png";
 import imogen from "../../assets/speakers/imogen-coe.webp";
+import tara from "../../assets/speakers/tara-chklovski.webp";
 import PanelScene from "../speakers/PanelScene.astro";
 import { Image } from "astro:assets";
 import { panelists } from "../../content/speakers/panelists";
@@ -59,7 +62,7 @@ const neuroDescription =
           image={imogen}
           size="lg"
         />
-        <PersonCard name="To be announced" announced={false} size="lg" />
+        <PersonCard name="Tara Chklovski" image={tara} size="lg" />
       </PersonGrid>
     </div>
     <Image
@@ -124,12 +127,6 @@ const neuroDescription =
         objectPosition="center 30%"
       />
       <PersonCard
-        {...panelists["Danielle Goldfarb"]}
-        name="Danielle Goldfarb"
-        title="Senior Fellow @ Centre for International Governance Innovation"
-        image={danielle}
-      />
-      <PersonCard
         {...panelists["Tiffany Costas"]}
         name="Tiffany Costas"
         title="Data Analyst @ Arcadis"
@@ -141,6 +138,7 @@ const neuroDescription =
         title="PhD Student, Computer Science @ University of Toronto"
         image={zixin}
       />
+      <PersonCard name="To be announced" announced={false} />
     </PersonGrid>
   </div>
 
@@ -155,7 +153,7 @@ const neuroDescription =
         description="As the need for sustainability grows, how should we be building toward a greener planet, who's leading that work, and what will it take to get there in time? Gathering perspectives from conservation, ecology, and the clean energy transition, this panel will explore the innovations, career paths, and technical and policy challenges shaping a more sustainable future for our planet."
       />
     </div>
-    <PersonGrid count={4} class="justify-self-center gap-x-6 md:order-1 md:justify-self-start">
+    <PersonGrid count={5} class="justify-self-center gap-x-6 md:order-1 md:justify-self-start">
       <PersonCard
         {...panelists["Fatima Crerar"]}
         name="Fatima Crerar"
@@ -180,6 +178,12 @@ const neuroDescription =
         title="Professor and University Research Chair @ University of Waterloo"
         image={aiping}
         objectPosition="center 32%"
+      />
+      <PersonCard
+        {...panelists["Paula Mackie"]}
+        name="Paula Mackie"
+        title="Science Development Manager @ Toronto Zoo"
+        image={paula}
       />
     </PersonGrid>
   </div>
@@ -300,7 +304,12 @@ const neuroDescription =
         title="Systems Engineering Intern @ Kepler Communications"
         image={sharvani}
       />
-      <PersonCard name="To be announced" announced={false} />
+      <PersonCard
+        {...panelists["Anastasiia Prysyazhnyuk"]}
+        name="Anastasiia Prysyazhnyuk"
+        title="Exploration Scientist @ Canadian Space Agency"
+        image={anastasiia}
+      />
     </PersonGrid>
   </div>
 
@@ -334,7 +343,12 @@ const neuroDescription =
         title="Manager of Commercial Capabilities Delivery @ Four Seasons Hotels and Resorts"
         image={diana}
       />
-      <PersonCard name="To be announced" announced={false} />
+      <PersonCard
+        {...panelists["Lauren McCabe"]}
+        name="Lauren McCabe"
+        title="Associate Director, Wholesale and Commercial Credit Risk @ RBC"
+        image={lauren}
+      />
     </PersonGrid>
   </div>
 </SectionLayout>
